@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="timerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Círculo externo -->
+  <circle cx="50" cy="50" r="45" fill="url(#timerGradient)" stroke="#1e40af" stroke-width="2"/>
+  
+  <!-- Círculo interno -->
+  <circle cx="50" cy="50" r="38" fill="white" opacity="0.95"/>
+  
+  <!-- Marcações de hora -->
+  <circle cx="50" cy="15" r="2" fill="#2563eb"/>
+  <circle cx="85" cy="50" r="2" fill="#2563eb"/>
+  <circle cx="50" cy="85" r="2" fill="#2563eb"/>
+  <circle cx="15" cy="50" r="2" fill="#2563eb"/>
+  
+  <!-- Ponteiro das horas -->
+  <line x1="50" y1="50" x2="50" y2="30" stroke="#1e40af" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Ponteiro dos minutos -->
+  <line x1="50" y1="50" x2="65" y2="50" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Ponteiro dos segundos -->
+  <line x1="50" y1="50" x2="50" y2="22" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Centro -->
+  <circle cx="50" cy="50" r="3" fill="#1e40af"/>
+</svg>
